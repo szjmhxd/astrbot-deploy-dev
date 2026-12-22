@@ -14,6 +14,7 @@ AstrBot 是一个支持 QQ / 微信 / KOOK 等平台的聊天机器人框架，�
 | [`docs/博客文档.md`](docs/博客文档.md) | 已发布博客《AstrBot 部署与插件开发手册：从 NAS 部署到 7 个插件的踩坑复盘》原文（[线上地址](https://szjmhxd.github.io/posts/7a3f9c2e/)） |
 | [`docs/博客索引.md`](docs/博客索引.md) | 已发布到 hexo 博客的 8 篇 AstrBot 相关文章索引与要点 |
 | [`docs/对话记录.md`](docs/对话记录.md) | 14 个部署/生态相关会话的脱敏纪要（原始记录含 Token/Cookie，不公开） |
+| [`docs/引用文件与重启资料.md`](docs/引用文件与重启资料.md) | 对话引用文件去向、关键环境参数与重启资料索引 |
 | `deploy/astrbot_deploy.sh` | Debian/NAS 一键拉取官方 compose 并启动 AstrBot |
 | `deploy/astrbot-compose.yml` | AstrBot 官方 compose 精简版（6185 面板 / 6199 OneBot WS） |
 | `deploy/snowluma-compose.yml` | SnowLuma 接入 QQ 的 compose（需自行创建 `.env`，不要提交） |
