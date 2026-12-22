@@ -1,0 +1,19 @@
+version: "3"
+
+services:
+  astrbot:
+    # 国内网络拉取失败/卡住时，把上行替换为：
+    # image: m.daocloud.io/docker.io/soulter/astrbot:latest
+    image: soulter/astrbot:latest
+    container_name: astrbot
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    ports:
+      - 6185:6185   # AstrBot WebUI 管理面板
+      - 6199:6199   # OneBot v11 (NapCat) WebSocket，不接 QQ 可删除此行
+    environment:
+      - TZ=Asia/Shanghai
+    volumes:
+      - /vol1/1000/docker/astrbot/data:/AstrBot/data
+      - /etc/localtime:/etc/localtime:ro
